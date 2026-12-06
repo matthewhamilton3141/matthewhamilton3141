@@ -1,7 +1,5 @@
-i'm matthew hamilton<br>
 studying systems design engineering @ uwaterloo<br>
 looking for summer 2027 internships<br>
-making machines see faster, in stealth
 
 learn more about me here:
 
